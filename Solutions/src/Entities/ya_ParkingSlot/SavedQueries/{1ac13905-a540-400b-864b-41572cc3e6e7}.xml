@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{1ac13905-a540-400b-864b-41572cc3e6e7}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_parkingslotid">
+          <cell name="ya_id" width="76" />
+          <cell name="ya_label" width="78" />
+          <cell name="ya_x" width="105" />
+          <cell name="ya_y" width="100" />
+          <cell name="ya_w" width="100" />
+          <cell name="ya_h" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_parkingslot">
+          <attribute name="ya_parkingslotid" />
+          <attribute name="ya_id" />
+          <order attribute="ya_id" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_label" />
+          <attribute name="ya_x" />
+          <attribute name="ya_y" />
+          <attribute name="ya_w" />
+          <attribute name="ya_h" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなParkingSlots" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

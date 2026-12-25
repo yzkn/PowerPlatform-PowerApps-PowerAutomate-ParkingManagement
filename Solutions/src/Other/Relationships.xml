@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_parkingslot" />
+  <EntityRelationship Name="business_unit_ya_slotstatus" />
+  <EntityRelationship Name="business_unit_ya_status" />
+  <EntityRelationship Name="lk_ya_parkingslot_createdby" />
+  <EntityRelationship Name="lk_ya_parkingslot_modifiedby" />
+  <EntityRelationship Name="lk_ya_slotstatus_createdby" />
+  <EntityRelationship Name="lk_ya_slotstatus_modifiedby" />
+  <EntityRelationship Name="lk_ya_status_createdby" />
+  <EntityRelationship Name="lk_ya_status_modifiedby" />
+  <EntityRelationship Name="owner_ya_parkingslot" />
+  <EntityRelationship Name="owner_ya_slotstatus" />
+  <EntityRelationship Name="owner_ya_status" />
+  <EntityRelationship Name="team_ya_parkingslot" />
+  <EntityRelationship Name="team_ya_slotstatus" />
+  <EntityRelationship Name="team_ya_status" />
+  <EntityRelationship Name="user_ya_parkingslot" />
+  <EntityRelationship Name="user_ya_slotstatus" />
+  <EntityRelationship Name="user_ya_status" />
+  <EntityRelationship Name="ya_ParkingSlot_ya_ParkingSlot_ya_SlotStat" />
+  <EntityRelationship Name="ya_SlotStatus_ya_Status_ya_Status" />
+</EntityRelationships>
