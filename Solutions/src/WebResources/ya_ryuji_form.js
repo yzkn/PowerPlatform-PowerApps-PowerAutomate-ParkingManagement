@@ -109,14 +109,21 @@ window.RyujiForm = RyujiForm;
     });
   }
 
+  const onChange = (context) => {
+    check(context.getFormContext());
+  };
+
+  // 新しい行を保存した後にも呼ばれるので、二重に登録しないように、外してから登録する
   RyujiForm.onLoad = function (context) {
     const form = context.getFormContext();
     ["ya_parkingslot", "ya_startdate", "ya_enddate"].forEach((name) => {
       const attribute = form.getAttribute(name);
       if (attribute) {
-        attribute.addOnChange(() => check(form));
+        attribute.removeOnChange(onChange);
+        attribute.addOnChange(onChange);
       }
     });
+    form.data.entity.removeOnSave(onSave);
     form.data.entity.addOnSave(onSave);
   };
 })();
